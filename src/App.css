@@ -14,8 +14,8 @@
 }
 
 .App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+  background-color: #0f1da1;
+  min-height: 10vh;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -35,4 +35,35 @@
   to {
     transform: rotate(360deg);
   }
+}
+
+.product-img{
+  height: 200px;
+  width: 80%;
+  object-fit: contain;
+}
+
+.prodName{
+  color: brown;
+}
+.prodDesc{
+  color: rgb(9, 13, 3);
+}
+
+.prodCost{
+  color: rgb(240, 40, 40);
+  font-weight: 700;
+}
+.product-img-pay{
+  width: 100%;
+  height: 500px;
+}
+.myh2{
+  font-weight: 800;
+  font-size: 40px;
+}
+
+.myh1{
+  font-weight: 800;
+  font-size: 60px;
 }
